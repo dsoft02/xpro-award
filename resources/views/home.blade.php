@@ -13,11 +13,11 @@
                     class="col-lg-6 order-2 order-lg-1 d-flex flex-column justify-content-center align-items-center text-center"
                     data-aos="zoom-out">
                     <h1 style="font-size: 3rem; font-weight: bold; color: #fff; text-transform: uppercase; text-shadow: 2px 2px 8px rgba(0,0,0,0.5); line-height: 1.2;">
-                        XPRO AWARD 2024
+                        XPRO AWARD 2025
                     </h1>
                     <!-- Subheading with a softer, modern feel -->
                     <p style="font-size: 1.2rem; color: #f4f4f4; font-style: italic; margin-top: 10px;">
-                        Join us in celebrating the outstanding achievements of our XPRO members in 2024. Your vote can
+                        Join us in celebrating the outstanding achievements of our XPRO members in 2025. Your vote can
                         help recognize the hard work, dedication, and passion of those who make XPRO truly exceptional.
                         <br/>Don’t miss out on supporting your favorite nominees!
                     </p>
@@ -29,7 +29,7 @@
                 <div class="col-lg-6 order-1 order-lg-2 hero-img d-flex flex-column justify-content-center"
                      data-aos="zoom-out" data-aos-delay="200"
                      style="z-index: 3; position: relative;">
-                    <img src="assets/img/logo.png" class="img-fluid animated" alt="XPRO Award 2024"
+                    <img src="assets/img/logo.png" class="img-fluid animated" alt="XPRO Award 2025"
                          style="max-height: 400px;">
                 </div>
             </div>

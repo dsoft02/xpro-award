@@ -10,8 +10,5 @@ class Voter extends Model
     use HasFactory;
 
     // Specify the fillable attributes
-    protected $fillable = [
-        'username',
-        'team_name',
-    ];
+    protected $guarded=[];
 }

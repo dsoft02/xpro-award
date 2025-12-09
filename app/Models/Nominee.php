@@ -9,7 +9,7 @@ class Nominee extends Model
 {
     use HasFactory;
 
-    protected $fillable = ['name', 'bio', 'category_id'];
+    protected $guarded=[];
 
     // Define the relationship with the Category model
     public function categories()

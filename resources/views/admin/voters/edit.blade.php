@@ -38,13 +38,8 @@
                                 @method('PUT')
                                 <div class="box-body">
                                     <div class="form-group">
-                                        <label for="username">Username</label>
-                                        <input type="text" class="form-control" name="username" id="username" placeholder="Enter Username" value="{{ old('username', $voter->username) }}" required
-                                        >
-                                    </div>
-                                    <div class="form-group">
-                                        <label for="team_name">Team Name</label>
-                                        <input type="text" class="form-control" name="team_name" id="team_name" placeholder="Enter Team Name" value="{{ old('team_name', $voter->team_name) }}" required
+                                        <label for="name">Voter's Name</label>
+                                        <input type="text" class="form-control" name="name" id="name" placeholder="Enter Username" value="{{ old('name', $voter->name) }}" required
                                         >
                                     </div>
                                 </div>

@@ -51,6 +51,16 @@ class Setting extends Model
         return (bool) self::getValue('declare_winner', false);
     }
 
+    public static function getFrontendSettings()
+    {
+        return [
+            'enable_voting' => self::isVotingEnabled(),
+            'voting_start_time' => self::getValue('voting_start_time'),
+            'voting_end_time' => self::getValue('voting_end_time'),
+            'declare_winner_enabled' => self::isDeclareWinnerEnabled(),
+        ];
+    }
+
     // Clear cache for a specific setting or all settings
     public static function clearCache(string $key = null): void
     {

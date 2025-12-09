@@ -98,10 +98,6 @@ desired effect
                   <!-- Navbar Right Menu -->
                   <div class="navbar-custom-menu">
                         <ul class="nav navbar-nav">
-                              <li>
-                                    <a href="{{ route('home') }}" title="Visit Website" target="_blank"><i class="fa fa-globe"></i></a>
-                              </li>
-                              <!-- /.messages-menu -->
                               <!-- User Account Menu -->
                               <li class="dropdown user user-menu">
                                     <!-- Menu Toggle Button -->

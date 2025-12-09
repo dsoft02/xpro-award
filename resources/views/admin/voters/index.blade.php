@@ -33,7 +33,6 @@
                         <tr>
                             <th>#</th>
                             <th>Voter Name</th>
-                            <th>Team</th>
                             <th class="text-center no-sort">Action</th>
                         </tr>
                         </thead>
@@ -42,8 +41,7 @@
                         @foreach($voters as $key => $voter)
                         <tr>
                             <td>{{ $key + 1 }}</td>
-                            <td>{{ $voter->username }}</td>
-                            <td class="text-wrap">{{ $voter->team_name }}</td>
+                            <td>{{ $voter->name }}</td>
                             <td class="text-center">
                                 <div class="d-flex justify-content-center align-items-center" style="gap: 5px;">
                                     <a class="btn btn-sm btn-info"

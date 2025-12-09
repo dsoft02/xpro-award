@@ -13,11 +13,8 @@ return new class extends Migration
     {
         Schema::create('voters', function (Blueprint $table) {
             $table->id();
-            $table->string('username');
-            $table->string('team_name')->nullable();
+            $table->string('name');
             $table->timestamps();
-
-            $table->unique(['username', 'team_name']);
         });
     }
 

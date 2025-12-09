@@ -6,20 +6,12 @@ use App\Http\Controllers\Admin\NomineeController;
 use App\Http\Controllers\Admin\SettingController;
 use App\Http\Controllers\Admin\VotersController;
 use App\Http\Controllers\ProfileController;
-use App\Http\Controllers\HomeController;
 use App\Http\Controllers\VoteController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/', [HomeController::class, 'index'])->name('home');
-//Route::middleware(['check.voting'])->group(function () {
-    //Route::get('category/{id}', [HomeController::class, 'showCategory'])->name('category.show');
-//});
-Route::post('vote/{nominee}/{category}', [VoteController::class, 'store'])->name('vote');
-Route::post('vote', [VoteController::class, 'store'])->name('vote.store');
-
-Route::middleware(['check.declare_winner'])->group(function ()  {
-    Route::get('winners', [HomeController::class, 'showWinners'])->name('winners');
-});
+Route::get('/', function () {
+    return redirect()->route('admin.home');
+})->name('home');
 
 Route::middleware('auth')->prefix('admin')->name('admin.')->group(function () {
     Route::get('/', [AdminController::class, 'dashboard'])->name('home');
